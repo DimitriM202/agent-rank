@@ -79,7 +79,7 @@ The fleet view adds it all up. For each task, only the best agent counts (no dou
 You need [uv](https://docs.astral.sh/uv/). Python 3.12 is installed by uv if needed.
 
 ```bash
-git clone <this repo> && cd agent-rank
+git clone https://github.com/DimitriM202/agent-rank.git && cd agent-rank
 uv sync
 uv run streamlit run app.py
 ```
