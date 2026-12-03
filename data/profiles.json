@@ -1,0 +1,45 @@
+[
+  {
+    "id": "consultant",
+    "name": "Consultant·e stratégie",
+    "description": "Accompagne des directions générales sur des diagnostics et des recommandations stratégiques.",
+    "team_size": 24,
+    "tasks": [
+      {"id": "c1", "name": "Synthétiser des documents clients", "description": "Lire un rapport, une étude ou un document interne du client et en tirer une note de synthèse.", "freq_per_week": 4, "duration_min": 60},
+      {"id": "c2", "name": "Construire la storyline d'une présentation", "description": "Structurer les messages et l'enchaînement des slides d'un livrable ou d'un comité.", "freq_per_week": 3, "duration_min": 90},
+      {"id": "c3", "name": "Faire une veille sectorielle ou un benchmark", "description": "Rechercher les tendances, les acteurs et les chiffres d'un marché ou de concurrents.", "freq_per_week": 2, "duration_min": 120},
+      {"id": "c4", "name": "Rédiger les comptes rendus de réunion client", "description": "Formaliser les décisions, les actions et les points ouverts après une réunion.", "freq_per_week": 5, "duration_min": 25},
+      {"id": "c5", "name": "Traiter ses e-mails", "description": "Lire, trier et répondre aux e-mails des clients et de l'équipe.", "freq_per_week": 10, "duration_min": 15},
+      {"id": "c6", "name": "Préparer des guides d'entretien", "description": "Préparer les questions d'interviews de clients ou d'experts pour un diagnostic.", "freq_per_week": 1.5, "duration_min": 45}
+    ]
+  },
+  {
+    "id": "developpeur",
+    "name": "Développeur·se",
+    "description": "Développe et maintient des applications métier pour des clients (Python, Java, SQL).",
+    "team_size": 18,
+    "tasks": [
+      {"id": "d1", "name": "Écrire des tests unitaires", "description": "Couvrir une fonction ou une classe par des tests automatisés, y compris les cas limites.", "freq_per_week": 5, "duration_min": 40},
+      {"id": "d2", "name": "Relire du code (revue de pull request)", "description": "Relire les changements d'un collègue et laisser des commentaires de revue.", "freq_per_week": 6, "duration_min": 30},
+      {"id": "d3", "name": "Déboguer une erreur", "description": "Comprendre une stack trace ou des logs et trouver la cause d'un bug.", "freq_per_week": 5, "duration_min": 45},
+      {"id": "d4", "name": "Documenter du code et des API", "description": "Écrire les docstrings, le README et la documentation des endpoints.", "freq_per_week": 2, "duration_min": 60},
+      {"id": "d5", "name": "Écrire des requêtes SQL", "description": "Extraire ou transformer des données dans une base relationnelle.", "freq_per_week": 4, "duration_min": 20},
+      {"id": "d6", "name": "Rédiger les messages de commit et les descriptions de PR", "description": "Décrire clairement ses changements pour l'historique Git et les relecteurs.", "freq_per_week": 8, "duration_min": 10},
+      {"id": "d7", "name": "Traiter ses e-mails", "description": "Lire, trier et répondre aux e-mails de l'équipe et des clients.", "freq_per_week": 5, "duration_min": 10}
+    ]
+  },
+  {
+    "id": "chef_projet",
+    "name": "Chef·fe de projet",
+    "description": "Pilote des projets de transformation : planning, risques, comités, coordination des équipes.",
+    "team_size": 12,
+    "tasks": [
+      {"id": "p1", "name": "Rédiger le reporting hebdomadaire", "description": "Préparer l'état d'avancement, la météo et les risques du projet pour le sponsor.", "freq_per_week": 1, "duration_min": 90},
+      {"id": "p2", "name": "Rédiger les comptes rendus de réunion et suivre les actions", "description": "Formaliser les décisions et suivre qui fait quoi pour quand.", "freq_per_week": 6, "duration_min": 25},
+      {"id": "p3", "name": "Tenir le registre des risques", "description": "Identifier, évaluer et suivre les risques et leurs plans de mitigation.", "freq_per_week": 1, "duration_min": 45},
+      {"id": "p4", "name": "Préparer les comités de pilotage", "description": "Construire la présentation et les messages clés d'un comité de pilotage.", "freq_per_week": 0.5, "duration_min": 120},
+      {"id": "p5", "name": "Traiter ses e-mails", "description": "Lire, trier et répondre aux e-mails des équipes, du client et du sponsor.", "freq_per_week": 12, "duration_min": 15},
+      {"id": "p6", "name": "Mettre à jour le planning", "description": "Mettre à jour les jalons et identifier les retards.", "freq_per_week": 2, "duration_min": 40}
+    ]
+  }
+]

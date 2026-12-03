@@ -1,0 +1,5 @@
+[client]
+toolbarMode = "minimal"   # masque le bouton « Deploy » et les menus de développement
+
+[browser]
+gatherUsageStats = false

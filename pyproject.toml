@@ -1,0 +1,20 @@
+[project]
+name = "agentrank"
+version = "0.1.0"
+description = "Rank internal AI agents by real usefulness for a user profile, with Mistral models."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai>=3.11.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

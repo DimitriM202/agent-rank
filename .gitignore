@@ -1,0 +1,21 @@
+# Secrets : la clé d'API reste sur ta machine
+.env
+.streamlit/secrets.toml
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Journal d'exécution local
+results/run.log
+
+# Configuration locale de Claude Code
+.claude/
+
+# Brief de travail personnel (reste local)
+BRIEF.md
