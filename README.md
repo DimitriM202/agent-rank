@@ -130,3 +130,7 @@ All data is **synthetic**. The agents, people, companies and numbers are invente
 - **Three test cases per agent give a trend, not a certainty.** In two runs with different generated test cases, the same agent's reliability moved by up to 7 points.
 - **The duplicate threshold was calibrated on this data.** The four intended duplicate pairs sit at 0.88–0.90, and the closest non-duplicate pair at 0.87. The margin is thin.
 - **Time saved is an estimate.** It relies on assumed saving rates per coverage level and, for the fleet view, an assumed target adoption.
+
+## License
+
+[MIT](LICENSE)

@@ -3,6 +3,7 @@ name = "agentrank"
 version = "0.1.0"
 description = "Rank internal AI agents by real usefulness for a user profile, with Mistral models."
 requires-python = ">=3.12"
+license = "MIT"
 dependencies = [
     "mistralai>=3.11.0",
     "pandas>=3.1.2",
